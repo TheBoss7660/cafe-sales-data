@@ -1,0 +1,2 @@
+The requirements to work on that data set are 
+Pandas, numpy and Jupyter notebook
